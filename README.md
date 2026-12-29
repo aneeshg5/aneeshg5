@@ -1,99 +1,91 @@
-# Aneesh Ganti
+<div align="center">
 
-**CS + Math @ UIUC · Expected May 2028**  
-ML Engineer Intern @ Brunswick Corporation · Founding Engineer @ PromoPigeon LLC · Computer Researcher @ UIUC  
-Open to **Summer 2027 SWE / AI / ML internships**
+<img src="assets/banner.svg" alt="Aneesh Ganti" width="100%" />
 
----
+<br />
 
-## Highlights
+[![Website](https://img.shields.io/badge/aneeshganti.dev-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aneeshganti.dev)
+[![Resume](https://img.shields.io/badge/Resume-10B981?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xNCAySDZhMiAyIDAgMCAwLTIgMnYxNmEyIDIgMCAwIDAgMiAyaDEyYTIgMiAwIDAgMCAyLTJWOHptLTEgN1YzLjVMMTguNSA5ek04IDEzaDh2MS41SDh6bTAgM2g4djEuNUg4em0wLTZoM3YxLjVIOHoiLz48L3N2Zz4=)](https://aneeshganti.dev/resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==)](https://www.linkedin.com/in/aneesh-ganti/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aneeshganti5@gmail.com)
 
-- 🏆 NASA Human Lander Challenge: **Best Presentation Award**, **$1,200 prize** over 30+ universities
-- 🚀 Selected for **UIUC's iVenture Accelerator Cohort 12**, building [PromoPigeon LLC](https://www.promopigeon.net/)
-- 📡 Evaluated agentic cryptanalysis tool decoding encrypted CAN signals on live marine systems, exposing helm vulnerability
-- 🔬 Built self-supervised frameworks for annotation-free, data-scarce segmentation with SAM + DINOv3 at Gupta AI Lab
+</div>
 
----
+## Experience
 
-## What I'm Currently Building + Deploying
+<p><img src="assets/logos/brunswick.png" width="46" align="left" /><b>Brunswick Corporation</b><br />Machine Learning Engineer Intern &nbsp;|&nbsp; <i>Jan 2026 – Present</i></p>
 
-- **Brunswick Corporation:** AI-driven CAN bus cryptanalysis tool for decoding encrypted marine protocols and a TypeScript + Workbox PWA that cut on-water test analysis from hours to <15s
-- **Promo Pigeon:** AI agents that automate product mockup generation from client emails to cut turnaround from days to seconds
-- **OrbitForge (personal):** Browser-based [satellite orbit simulator](https://orbitforge.pages.dev) comparing 3 Kalman filters on real satellite tracking data
+- Built regression and classification models for a propeller tool, saving **\$90,000+** in testing for **500+** users.
+- Developed a patented YOLOv11 wipeout detector that tracks tow sports riders at **97%** accuracy.
 
----
+<p><img src="assets/logos/promopigeon.png" width="46" align="left" /><b>PromoPigeon LLC</b><br />Founding Engineer &nbsp;|&nbsp; <i>Feb 2026 – Dec 2026</i></p>
 
-## Tech Stack
+- Built Gemini agents on AWS that cut merch mockup turnaround from **2 days to 10s** across **2,000+** orders.
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Swift](https://img.shields.io/badge/Swift-F54A2A?style=flat-square&logo=swift&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+<p><img src="assets/logos/uiuc.png" width="46" align="left" /><b>University of Illinois Urbana-Champaign</b><br />Undergraduate Researcher &nbsp;|&nbsp; <i>Feb 2026 – Present</i></p>
 
-**AI / ML**  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
-![PEFT](https://img.shields.io/badge/PEFT-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![LoRA](https://img.shields.io/badge/LoRA-EE4C2C?style=flat-square&logo=huggingface&logoColor=white)
+- First-author paper in review on zero-shot image segmentation, advised by [Professor Saurabh Gupta](https://saurabhg.web.illinois.edu/).
 
-**GenAI**  
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7B2FBE?style=flat-square&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D4A574?style=flat-square&logo=anthropic&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-FF6B35?style=flat-square&logo=databricks&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
-![vLLM](https://img.shields.io/badge/vLLM-FF6B6B?style=flat-square&logo=meta&logoColor=white)
+<p><img src="assets/logos/tekweld.png" width="46" align="left" /><b>Tekweld Manufacturing</b><br />Software Engineer Intern &nbsp;|&nbsp; <i>May 2025 – Feb 2026</i></p>
 
-**Full-Stack**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6C37?style=flat-square&logo=postman&logoColor=white)
+- Shipped an LLM design pipeline on AWS that cut product label creation from **1 week to 15 minutes**.
 
-**Cloud & Infra**  
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![SLURM](https://img.shields.io/badge/SLURM-006400?style=flat-square&logo=linux&logoColor=white)
+## Projects and Open Source
 
-**Databases**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DD0031?style=flat-square&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![IndexedDB](https://img.shields.io/badge/IndexedDB-FF7139?style=flat-square&logo=firefox&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://github.com/aneeshg5/ForeTrack4D"><img src="assets/foretrack4d.gif" alt="ForeTrack4D demo" width="100%" /></a></p>
+      <h3><a href="https://github.com/aneeshg5/ForeTrack4D">ForeTrack4D</a></h3>
+      Diffusion model that forecasts a hand-held object's 3D motion from one image, cutting error by <b>52%</b>.
+      <br /><br />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://github.com/aneeshg5/OrbitForge"><img src="assets/orbitforge.gif" alt="OrbitForge demo" width="100%" /></a></p>
+      <h3><a href="https://github.com/aneeshg5/OrbitForge">OrbitForge</a> <a href="https://orbitforge.pages.dev"><img align="right" src="https://img.shields.io/badge/Live_Demo-2EA043?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo" /></a></h3>
+      Browser satellite simulator comparing three Kalman filters on real data, with <b>1M+</b> updates in <b>461 ms</b>.
+      <br /><br />
+      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://github.com/aneeshg5/SurgeShift"><img src="assets/surgeshift.gif" alt="SurgeShift demo" width="100%" /></a></p>
+      <h3><a href="https://github.com/aneeshg5/SurgeShift">SurgeShift</a> 🏆</h3>
+      Campus transit simulator that places extra buses, cutting riders left behind by <b>18%</b> across 98 days.
+      <br /><br />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/WebGL2-990000?style=flat-square&logo=webgl&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://github.com/zengm-games/zengm"><img src="assets/basketball-gm.gif" alt="Basketball GM" width="100%" /></a></p>
+      <h3><a href="https://github.com/zengm-games/zengm">Basketball GM</a> <a href="https://play.basketball-gm.com"><img align="right" src="https://img.shields.io/badge/Live_Demo-2EA043?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo" /></a></h3>
+      Contributor to an open-source sports sim with <b>50,000+</b> users, shipping <b>20+</b> engine features.
+      <br /><br />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Web%20Workers-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+    </td>
+  </tr>
+</table>
 
-**Other**  
-![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
-![WebGL2](https://img.shields.io/badge/WebGL2-990000?style=flat-square&logo=opengl&logoColor=white)
-![Workbox](https://img.shields.io/badge/Workbox-FF6D00?style=flat-square&logo=googlechrome&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Eigen](https://img.shields.io/badge/Eigen-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+## Technical Skills
 
----
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" /> <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /></td>
+  </tr>
+  <tr>
+    <td><b>AI / ML</b></td>
+    <td><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" /> <img src="https://img.shields.io/badge/vLLM-30A2FF?style=flat-square&logo=vllm&logoColor=white" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" /> <img src="https://img.shields.io/badge/LoRA%20%2F%20PEFT-8B5CF6?style=flat-square&logo=huggingface&logoColor=white" /> <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" /></td>
+  </tr>
+  <tr>
+    <td><b>Systems&nbsp;and&nbsp;Web</b></td>
+    <td><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" /> <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xOS4zNSAxMC4wNEE3LjQ5IDcuNDkgMCAwIDAgMTIgNEM5LjExIDQgNi42IDUuNjQgNS4zNSA4LjA0QTUuOTk0IDUuOTk0IDAgMCAwIDAgMTRjMCAzLjMxIDIuNjkgNiA2IDZoMTNjMi43NiAwIDUtMi4yNCA1LTUgMC0yLjY0LTIuMDUtNC43OC00LjY1LTQuOTZ6Ii8+PC9zdmc+" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /></td>
+  </tr>
+</table>
 
-## GitHub Stats
+## Honors
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=aneeshg5&theme=dark&hide_border=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aneeshg5&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact&hide=Jupyter%20Notebook)
+- 🥇 **1st Place:** C3 AI Code Hackathon · *2026*
+- 🎤 **Best Presentation Award:** NASA Human Lander Challenge · *2025*
+- 💡 **Cohort 12:** Gies College of Business iVenture Accelerator · *2026*
