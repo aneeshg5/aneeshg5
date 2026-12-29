@@ -13,20 +13,20 @@
 
 ## Experience
 
+<p><img src="assets/logos/brunswick.png" width="46" align="left" /><b>Brunswick Corporation</b><br />Machine Learning Engineer Intern &nbsp;|&nbsp; <i>Jan 2026 – Present</i></p>
+
+- Built regression and classification models for a propeller tool that saved **\$90,000+** in testing for **500+** users.
+- Developed a patented YOLOv11 wipeout detector that tracks tow sports riders at **97%** accuracy.
+
 <p><img src="assets/logos/uiuc.png" width="46" align="left" /><b>University of Illinois Urbana-Champaign</b><br />Undergraduate Researcher &nbsp;|&nbsp; <i>Feb 2026 – Present</i></p>
 
 - First-author paper in review on zero-shot image segmentation, advised by [Professor Saurabh Gupta](https://saurabhg.web.illinois.edu/).
-- Designed a ViT-conditioned diffusion model that forecasts 3D object motion from images, cutting final error by **52%**.
-
-<p><img src="assets/logos/brunswick.png" width="46" align="left" /><b>Brunswick Corporation</b><br />Machine Learning Engineer Intern &nbsp;|&nbsp; <i>Jan 2026 – Present</i></p>
-
-- Built regression and classification models for a propeller tool, saving **\$90,000+** in testing for **500+** users.
-- Developed a patented YOLOv11 wipeout detector that tracks tow sports riders at **97%** accuracy.
+- Designed a ViT-conditioned diffusion model that forecasts 3D object motion from images and cuts final error by **52%**.
 
 <p><img src="assets/logos/promopigeon.png" width="46" align="left" /><b>PromoPigeon LLC</b><br />Founding Engineer &nbsp;|&nbsp; <i>Feb 2026 – Dec 2026</i></p>
 
 - Deployed Gemini agents on AWS that cut merch mockup turnaround from **2 days to 10s** across **2,000+** orders.
-- Engineered an OpenCV and PyMuPDF system that segments logo vectors, raising artwork success from **45% to 83%**.
+- Engineered an OpenCV and PyMuPDF logo segmentation system that raised artwork success from **45% to 83%**.
 
 ## Projects and Open Source
 
@@ -51,7 +51,7 @@
     <td width="50%" valign="top">
       <p align="center"><a href="https://github.com/zengm-games/zengm"><img src="assets/basketball-gm.gif" alt="Basketball GM" width="100%" /></a></p>
       <h3><a href="https://github.com/zengm-games/zengm">Basketball GM</a> <a href="https://play.basketball-gm.com"><img align="right" src="https://img.shields.io/badge/Live_Demo-2EA043?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo" /></a></h3>
-      Contributor to an open-source sports sim with <b>50,000+</b> users, shipping <b>20+</b> features to its multithreaded engine.
+      Shipped <b>20+</b> features to the multithreaded game engine of an open-source sports simulation with <b>50,000+</b> users.
       <br /><br />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Web%20Workers-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
     </td>
