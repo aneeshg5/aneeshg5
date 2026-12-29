@@ -42,27 +42,27 @@
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://github.com/aneeshg5/OrbitForge"><img src="assets/orbitforge.gif" alt="OrbitForge demo" width="100%" /></a></p>
-      <h3><a href="https://github.com/aneeshg5/OrbitForge">OrbitForge</a> <a href="https://orbitforge.pages.dev"><img align="right" src="https://img.shields.io/badge/Live_Demo-2EA043?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo" /></a></h3>
-      Browser satellite simulator comparing three Kalman filters on real tracking data that runs <b>1M+</b> filter updates in <b>461 ms</b>.
-      <br /><br />
-      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <p align="center"><a href="https://github.com/aneeshg5/SurgeShift"><img src="assets/surgeshift.gif" alt="SurgeShift demo" width="100%" /></a></p>
       <h3><a href="https://github.com/aneeshg5/SurgeShift">SurgeShift</a> 🏆</h3>
       Campus transit simulator that places extra buses where needed and cuts riders left behind by <b>18%</b> over 98 days.
       <br /><br />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/WebGL2-990000?style=flat-square&logo=webgl&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <p align="center"><a href="https://github.com/zengm-games/zengm"><img src="assets/basketball-gm.gif" alt="Basketball GM" width="100%" /></a></p>
       <h3><a href="https://github.com/zengm-games/zengm">Basketball GM</a> <a href="https://play.basketball-gm.com"><img align="right" src="https://img.shields.io/badge/Live_Demo-2EA043?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo" /></a></h3>
       Contributor to an open-source sports sim with <b>50,000+</b> users, shipping <b>20+</b> features to its multithreaded engine.
       <br /><br />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Web%20Workers-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><a href="https://github.com/aneeshg5/OrbitForge"><img src="assets/orbitforge.gif" alt="OrbitForge demo" width="100%" /></a></p>
+      <h3><a href="https://github.com/aneeshg5/OrbitForge">OrbitForge</a> <a href="https://orbitforge.pages.dev"><img align="right" src="https://img.shields.io/badge/Live_Demo-2EA043?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo" /></a></h3>
+      Browser satellite simulator comparing three Kalman filters on real tracking data that runs <b>1M+</b> filter updates in <b>461 ms</b>.
+      <br /><br />
+      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" /> <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
     </td>
   </tr>
 </table>
