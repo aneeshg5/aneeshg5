@@ -26,10 +26,6 @@
 
 - First-author paper in review on zero-shot image segmentation, advised by [Professor Saurabh Gupta](https://saurabhg.web.illinois.edu/).
 
-<p><img src="assets/logos/tekweld.png" width="46" align="left" /><b>Tekweld Manufacturing</b><br />Software Engineer Intern &nbsp;|&nbsp; <i>May 2025 – Feb 2026</i></p>
-
-- Shipped an LLM design pipeline on AWS that cut product label creation from **1 week to 15 minutes**.
-
 ## Projects and Open Source
 
 <table>
@@ -83,9 +79,3 @@
     <td><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" /> <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xOS4zNSAxMC4wNEE3LjQ5IDcuNDkgMCAwIDAgMTIgNEM5LjExIDQgNi42IDUuNjQgNS4zNSA4LjA0QTUuOTk0IDUuOTk0IDAgMCAwIDAgMTRjMCAzLjMxIDIuNjkgNiA2IDZoMTNjMi43NiAwIDUtMi4yNCA1LTUgMC0yLjY0LTIuMDUtNC43OC00LjY1LTQuOTZ6Ii8+PC9zdmc+" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /></td>
   </tr>
 </table>
-
-## Honors
-
-- 🥇 **1st Place:** C3 AI Code Hackathon · *2026*
-- 🎤 **Best Presentation Award:** NASA Human Lander Challenge · *2025*
-- 💡 **Cohort 12:** Gies College of Business iVenture Accelerator · *2026*
