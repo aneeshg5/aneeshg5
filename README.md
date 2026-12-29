@@ -17,6 +17,7 @@
 
 - Built regression and classification models for a propeller tool, saving **\$90,000+** in testing for **500+** users.
 - Developed a patented YOLOv11 wipeout detector that tracks tow sports riders at **97%** accuracy.
+- Developed a patented wipeout detector model for tow sports with YOLOv11 and kinematics to track riders at **97%** accuracy without human spotters.
 
 <p><img src="assets/logos/promopigeon.png" width="46" align="left" /><b>PromoPigeon LLC</b><br />Founding Engineer &nbsp;|&nbsp; <i>Feb 2026 – Dec 2026</i></p>
 
