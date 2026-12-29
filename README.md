@@ -13,18 +13,20 @@
 
 ## Experience
 
+<p><img src="assets/logos/uiuc.png" width="46" align="left" /><b>University of Illinois Urbana-Champaign</b><br />Undergraduate Researcher &nbsp;|&nbsp; <i>Feb 2026 – Present</i></p>
+
+- First-author paper in review on zero-shot image segmentation, advised by [Professor Saurabh Gupta](https://saurabhg.web.illinois.edu/).
+- Designed a ViT-conditioned diffusion model that forecasts 3D object motion from images, cutting final error by **52%**.
+
 <p><img src="assets/logos/brunswick.png" width="46" align="left" /><b>Brunswick Corporation</b><br />Machine Learning Engineer Intern &nbsp;|&nbsp; <i>Jan 2026 – Present</i></p>
 
 - Built regression and classification models for a propeller tool, saving **\$90,000+** in testing for **500+** users.
 - Developed a patented YOLOv11 wipeout detector that tracks tow sports riders at **97%** accuracy.
-  
+
 <p><img src="assets/logos/promopigeon.png" width="46" align="left" /><b>PromoPigeon LLC</b><br />Founding Engineer &nbsp;|&nbsp; <i>Feb 2026 – Dec 2026</i></p>
 
 - Deployed Gemini agents on AWS that cut merch mockup turnaround from **2 days to 10s** across **2,000+** orders.
-
-<p><img src="assets/logos/uiuc.png" width="46" align="left" /><b>University of Illinois Urbana-Champaign</b><br />Undergraduate Researcher &nbsp;|&nbsp; <i>Feb 2026 – Present</i></p>
-
-- First-author paper in review on zero-shot image segmentation, advised by [Professor Saurabh Gupta](https://saurabhg.web.illinois.edu/).
+- Engineered an OpenCV and PyMuPDF system that segments logo vectors, raising artwork success from **45% to 83%**.
 
 ## Projects and Open Source
 
